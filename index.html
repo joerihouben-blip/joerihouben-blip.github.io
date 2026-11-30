@@ -478,6 +478,16 @@ footer {
     footer { font-size: 9px; padding: 3px 3%; }
     .cijfer { height: 23px; width: 18px; font-size: 13px; }
 }
+
+/* Uitklapbare rubrieken voor brandstofinstallaties */
+.fuel-menu, .fuel-group { border: 1px solid #ffc7be; border-radius: 6px; background: #fff5f2; min-width: 0; }
+.fuel-menu summary, .fuel-group summary { cursor: pointer; font-size: 11px; font-weight: bold; padding: 8px 7px; color: #123052; overflow-wrap: anywhere; }
+.fuel-menu > summary { background: #ffe8e5; border-radius: 5px; }
+.fuel-items { display: grid; gap: 4px; padding: 5px; }
+.fuel-group.gas { background: #edf6ff; border-color: #b7d6f3; }
+.fuel-group.gas .entry { background: #e8f4ff; border-color: #d0e5f8; }
+.fuel-menu summary:focus-visible, .fuel-group summary:focus-visible { outline: 2px solid #065da6; outline-offset: -2px; }
+
 </style>
 </head>
 
@@ -580,36 +590,47 @@ footer {
     </div>
 
     <div class="entries">
-
-        <a class="entry" href="7Ti-stookolie_V51_nieuwe_doorsnede.html">
-            <span class="entry-icon">▶</span>
-            Stookoliebrander – simulatie
-            <span class="arrow">›</span>
-        </a>
-
-        <a class="entry" href="Huisbrandolie_7TI%20%281%29.html">
+<details class="fuel-menu"><summary>🔥 Stookolie- en gasinstallaties</summary><div class="fuel-items"><details class="fuel-group oil"><summary>Stookolie-installaties</summary><div class="fuel-items"><a class="entry" href="Huisbrandolie_7TI%20%281%29.html">
             <span class="entry-icon">▤</span>
             Theorie huisbrandolie
             <span class="arrow">›</span>
         </a>
-
-        <a class="entry" href="Cursus_Stookruimte_70kW_7TI_Theorie_zonder_vermelding.html">
-            <span class="entry-icon">▤</span>
-            Stookruimte tot 70 kW – theorie
+<a class="entry" href="7Ti-stookolie_V51_nieuwe_doorsnede.html">
+            <span class="entry-icon">▶</span>
+            Stookoliebrander – simulatie
             <span class="arrow">›</span>
         </a>
-
-        <a class="entry" href="Elektrische_werking_stookoliebrander_7TI.html">
+<a class="entry" href="Elektrische_werking_stookoliebrander_7TI.html">
             <span class="entry-icon">⚡</span>
             Elektrische werking brander
             <span class="arrow">›</span>
         </a>
-
-        <a class="entry" href="Gasketel_7TI%20%281%29.html">
+<a class="entry" href="Cursus_7TI_Condenserende_stookolieketel_veiligheidstijd.html">
+                <span class="entry-icon">🔥</span>
+                <span>Condenserende stookolieketel</span>
+                <span class="arrow">›</span>
+            </a>
+<a class="entry" href="Cursus_Stookruimte_70kW_7TI_Theorie_zonder_vermelding.html">
+            <span class="entry-icon">▤</span>
+            Stookruimte tot 70 kW – theorie
+            <span class="arrow">›</span>
+        </a>
+</div></details><details class="fuel-group gas"><summary>Gasinstallaties</summary><div class="fuel-items"><a class="entry" href="Gasketel_7TI%20%281%29.html">
             <span class="entry-icon">▶</span>
             Gasketel – simulatie
             <span class="arrow">›</span>
         </a>
+<a class="entry" href="Gasleiding_Rekentool_Overzichtelijk.html"><span class="entry-icon">📐</span>Gasleiding berekenen volgens CERGA<span class="arrow">›</span></a></div></details></div></details>
+
+        
+
+        
+
+        
+
+        
+
+        
 
         <div class="entry pending">
             <span class="entry-icon">♨</span>
@@ -622,11 +643,7 @@ footer {
             Expansievat
             <span class="arrow">›</span>
         </a>
-            <a class="entry" href="Cursus_7TI_Condenserende_stookolieketel_veiligheidstijd.html">
-                <span class="entry-icon">🔥</span>
-                <span>Condenserende stookolieketel</span>
-                <span class="arrow">›</span>
-            </a>
+            
 
 
     </div>
